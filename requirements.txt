@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+spacy
+sentence-transformers
+torch
+transformers
+tqdm
+PyYAML
+jupyter
+notebook
+ipykernel
+streamlit

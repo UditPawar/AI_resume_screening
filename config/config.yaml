@@ -1,0 +1,22 @@
+project:
+  name: "AI Resume Screening & Job Matching System"
+  random_state: 42
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  outputs_dir: "outputs"
+  reports_dir: "outputs/reports"
+  charts_dir: "outputs/charts"
+  models_dir: "models"
+
+nlp:
+  spacy_model: "en_core_web_sm"
+  sentence_transformer_model: "all-MiniLM-L6-v2"
+
+scoring:
+  semantic_similarity_weight: 0.50
+  skill_match_weight: 0.30
+  experience_relevance_weight: 0.10
+  role_category_match_weight: 0.10
+
